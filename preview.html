@@ -9,14 +9,16 @@
     --border:#9C9C9C; --muted:#4A4A4A; --sel:#3570C2; --selfg:#FFF;
     --red:#C43A3D; --yellow:#F5BE4E; --green:#367F39;
     --kw:#1F5AA8; --str:#367F39; --num:#B25000; --type:#0B6E7B; --com:#6E6E6E;
-    --tbg:#ECECEC; --twhite:#CFCFCF; --tblack:#333;
+    --tbg:#EDE9E2; --tfg:#24201C; --tsel:#D3C9B8; --tcur:#4A443D;
+    --tred:#A33523; --tgrn:#496317; --tylw:#805105; --tblu:#385B94; --tmag:#814485; --tcyn:#1C6562;
   }
   .dark {
     --bg:#2E2E2E; --editor:#262626; --fg:#E8E8E8; --sidebar:#333;
     --border:#555; --muted:#A8A8A8; --sel:#7FB2F0; --selfg:#1E1E1E;
     --red:#F2777A; --yellow:#F5BE4E; --green:#8FD19E;
     --kw:#7FB2F0; --str:#8FD19E; --num:#F0A860; --type:#6FD0D8; --com:#9A9A9A;
-    --tbg:#262626; --twhite:#E8E8E8; --tblack:#333;
+    --tbg:#2A2724; --tfg:#EAE4DA; --tsel:#4C4640; --tcur:#E2DACD;
+    --tred:#EE8466; --tgrn:#B4C67A; --tylw:#F0B860; --tblu:#8FAFD6; --tmag:#C9A0C8; --tcyn:#82C4B8;
   }
   * { box-sizing:border-box; margin:0; }
   body { font:13px -apple-system, "Helvetica Neue", sans-serif; background:#B8B8B8; padding:24px; }
@@ -33,8 +35,10 @@
   .ed { flex:1; background:var(--editor); color:var(--fg); padding:14px; font:12px/1.7 "SF Mono", Menlo, monospace; white-space:pre; }
   .kw{color:var(--kw)} .str{color:var(--str)} .num{color:var(--num)} .ty{color:var(--type)} .com{color:var(--com); font-style:italic} .fn{color:var(--kw)}
   .stat { padding:7px 14px; background:var(--bg); border-top:1px solid var(--border); color:var(--muted); display:flex; gap:18px; font-size:12px; }
-  .term { background:var(--tbg); color:var(--fg); font:12px/1.7 "SF Mono", Menlo, monospace; padding:12px 14px; border-top:1px solid var(--border); white-space:pre; }
-  .c-red{color:var(--red)} .c-grn{color:var(--green)} .c-ylw{color:#B25E09} .c-blu{color:var(--kw)} .c-cyn{color:var(--type)} .c-mag{color:#7B3FA0} .dark .c-ylw{color:#F5BE4E} .dark .c-mag{color:#C79BE8}
+  .term { background:var(--tbg); color:var(--tfg); font:12px/1.7 "SF Mono", Menlo, monospace; padding:12px 14px; border-top:1px solid var(--border); white-space:pre; }
+  .c-red{color:var(--tred)} .c-grn{color:var(--tgrn)} .c-ylw{color:var(--tylw)} .c-blu{color:var(--tblu)} .c-cyn{color:var(--tcyn)} .c-mag{color:var(--tmag)}
+  .t-sel{background:var(--tsel)} .t-cur{background:var(--tcur); color:var(--tbg)}
+  .sw { display:flex; gap:0; margin-top:6px; } .sw span { width:22px; height:14px; display:inline-block; }
   .caption { padding:6px 12px; font-size:12px; color:#333; background:#B8B8B8; }
 </style>
 </head>
@@ -54,11 +58,12 @@
     <span class="fn">format!</span>(<span class="str">"hello, {} (x{})"</span>, name, count)
 }</div>
       <div class="term">~ <span class="c-blu">cargo</span> <span class="c-grn">build</span>
-<span class="c-grn">✔ compiled</span> in <span class="c-ylw">1.8s</span> · <span class="c-red">0 warnings</span> · <span class="c-cyn">info</span> · <span class="c-mag">debug</span></div>
+<span class="c-grn">✔ compiled</span> in <span class="c-ylw">1.8s</span> · <span class="c-red">0 warnings</span> · <span class="c-cyn">info</span> · <span class="c-mag">debug</span>
+<span class="t-sel">selected text</span> $ <span class="t-cur"> </span><div class="sw"><span style="background:#3A3530"></span><span style="background:#A33523"></span><span style="background:#496317"></span><span style="background:#805105"></span><span style="background:#385B94"></span><span style="background:#814485"></span><span style="background:#1C6562"></span><span style="background:#D6CFC4"></span></div><div class="sw" style="margin-top:0"><span style="background:#6A6259"></span><span style="background:#B83C27"></span><span style="background:#53701A"></span><span style="background:#915B06"></span><span style="background:#4067A7"></span><span style="background:#924C97"></span><span style="background:#20726F"></span><span style="background:#F7F4EE"></span></div></div>
       <div class="stat"><span>✓ build passed</span><span>⚠ 1 deprecation</span><span>✖ test failed</span><span>main*</span></div>
     </div>
   </div>
-  <div class="caption">Metal Gray (light) — panels #E8E8E8 · sidebar #DCDCDC · borders #9C9C9C · text #1E1E1E · selection #3570C2</div>
+  <div class="caption">Metal Gray (light) — panels #E8E8E8 · sidebar #DCDCDC · borders #9C9C9C · text #1E1E1E · selection #3570C2<br>Terminal (warm) — background #EDE9E2 · text #24201C · red #A33523 · amber #805105 · olive #496317 · blue #385B94</div>
 </div>
 
 <div class="variant dark">
@@ -74,11 +79,12 @@
     <span class="fn">format!</span>(<span class="str">"hello, {} (x{})"</span>, name, count)
 }</div>
       <div class="term">~ <span class="c-blu">cargo</span> <span class="c-grn">build</span>
-<span class="c-grn">✔ compiled</span> in <span class="c-ylw">1.8s</span> · <span class="c-red">0 warnings</span> · <span class="c-cyn">info</span> · <span class="c-mag">debug</span></div>
+<span class="c-grn">✔ compiled</span> in <span class="c-ylw">1.8s</span> · <span class="c-red">0 warnings</span> · <span class="c-cyn">info</span> · <span class="c-mag">debug</span>
+<span class="t-sel">selected text</span> $ <span class="t-cur"> </span><div class="sw"><span style="background:#3A3632"></span><span style="background:#EE8466"></span><span style="background:#B4C67A"></span><span style="background:#F0B860"></span><span style="background:#8FAFD6"></span><span style="background:#C9A0C8"></span><span style="background:#82C4B8"></span><span style="background:#E2DACD"></span></div><div class="sw" style="margin-top:0"><span style="background:#9C948A"></span><span style="background:#F4A088"></span><span style="background:#CAD89A"></span><span style="background:#F6CD86"></span><span style="background:#AFC8E6"></span><span style="background:#DDBCDB"></span><span style="background:#A3D6CC"></span><span style="background:#F7F3EC"></span></div></div>
       <div class="stat"><span>✓ build passed</span><span>⚠ 1 deprecation</span><span>✖ test failed</span><span>main*</span></div>
     </div>
   </div>
-  <div class="caption">Metal Gray Graphite (dark) — background #2E2E2E · editor #262626 · borders #555555 · text #E8E8E8</div>
+  <div class="caption">Metal Gray Graphite (dark) — background #2E2E2E · editor #262626 · borders #555555 · text #E8E8E8<br>Terminal (warm) — background #2A2724 · text #EAE4DA · red #EE8466 · amber #F0B860 · olive #B4C67A · blue #8FAFD6</div>
 </div>
 </body>
 </html>
