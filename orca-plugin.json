@@ -1,0 +1,26 @@
+{
+  "manifestVersion": 2,
+  "id": "metal-gray-theme",
+  "name": "Metal Gray",
+  "version": "0.1.0",
+  "description": "Mac OS X Tiger/Leopard era brushed-metal look: flat cool grays, Aqua blue selection, traffic-light statuses. Solid colors only.",
+  "license": "MIT",
+  "engines": {
+    "orca": ">=1.4.246"
+  },
+  "execution": "data",
+  "contributes": {
+    "themes": [
+      {
+        "id": "metal-gray",
+        "title": "Metal Gray",
+        "path": "themes/metal-gray.json"
+      },
+      {
+        "id": "metal-gray-graphite",
+        "title": "Metal Gray Graphite",
+        "path": "themes/metal-gray-graphite.json"
+      }
+    ]
+  }
+}

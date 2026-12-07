@@ -1,0 +1,131 @@
+{
+  "schemaVersion": 1,
+  "base": "light",
+  "tokens": {
+    "--background": "#E8E8E8",
+    "--editor-surface": "#F5F5F5",
+    "--foreground": "#1E1E1E",
+    "--card": "#EFEFEF",
+    "--card-foreground": "#1E1E1E",
+    "--popover": "#F0F0F0",
+    "--popover-foreground": "#1E1E1E",
+    "--primary": "#3570C2",
+    "--primary-foreground": "#FFFFFF",
+    "--secondary": "#DEDEDE",
+    "--secondary-foreground": "#1E1E1E",
+    "--muted": "#DCDCDC",
+    "--muted-foreground": "#4A4A4A",
+    "--accent": "#B8B8B8",
+    "--accent-foreground": "#1E1E1E",
+    "--border": "#9C9C9C",
+    "--input": "#FFFFFF",
+    "--ring": "#3570C2",
+    "--sidebar": "#DCDCDC",
+    "--sidebar-foreground": "#1E1E1E",
+    "--sidebar-accent": "#C8C8C8",
+    "--sidebar-accent-foreground": "#1E1E1E",
+    "--sidebar-border": "#9C9C9C",
+    "--sidebar-ring": "#3570C2"
+  },
+  "tokenColors": [
+    {
+      "name": "Comments",
+      "scope": ["comment", "punctuation.definition.comment"],
+      "settings": { "foreground": "#6E6E6E", "fontStyle": "italic" }
+    },
+    {
+      "name": "Keywords",
+      "scope": ["keyword", "storage.type", "storage.modifier", "variable.language"],
+      "settings": { "foreground": "#1F5AA8" }
+    },
+    {
+      "name": "Operators",
+      "scope": ["keyword.operator"],
+      "settings": { "foreground": "#333333" }
+    },
+    {
+      "name": "Strings",
+      "scope": ["string", "punctuation.definition.string", "markup.inline.raw", "markup.raw"],
+      "settings": { "foreground": "#367F39" }
+    },
+    {
+      "name": "Escapes and regular expressions",
+      "scope": ["constant.character.escape", "string.regexp"],
+      "settings": { "foreground": "#B25000" }
+    },
+    {
+      "name": "Numbers and constants",
+      "scope": ["constant.numeric", "constant", "support.constant", "variable.other.constant"],
+      "settings": { "foreground": "#B25000" }
+    },
+    {
+      "name": "Functions",
+      "scope": ["entity.name.function", "support.function", "meta.function-call"],
+      "settings": { "foreground": "#1F5AA8" }
+    },
+    {
+      "name": "Types",
+      "scope": ["entity.name.type", "entity.name.class", "entity.name.namespace", "entity.other.inherited-class", "support.type", "support.class"],
+      "settings": { "foreground": "#0B6E7B" }
+    },
+    {
+      "name": "Variables",
+      "scope": ["variable", "variable.parameter", "support.variable"],
+      "settings": { "foreground": "#1E1E1E" }
+    },
+    {
+      "name": "Punctuation",
+      "scope": ["punctuation", "meta.brace"],
+      "settings": { "foreground": "#333333" }
+    },
+    {
+      "name": "Tags",
+      "scope": ["entity.name.tag"],
+      "settings": { "foreground": "#1F5AA8" }
+    },
+    {
+      "name": "Attributes and keys",
+      "scope": ["entity.other.attribute-name", "support.type.property-name"],
+      "settings": { "foreground": "#0B6E7B" }
+    },
+    {
+      "name": "Decorators",
+      "scope": ["meta.decorator", "entity.name.function.decorator"],
+      "settings": { "foreground": "#B25000" }
+    },
+    {
+      "name": "Headings",
+      "scope": ["markup.heading", "entity.name.section"],
+      "settings": { "foreground": "#1E1E1E", "fontStyle": "bold" }
+    },
+    {
+      "name": "Bold and italic markup",
+      "scope": ["markup.bold"],
+      "settings": { "fontStyle": "bold" }
+    },
+    {
+      "scope": ["markup.italic"],
+      "settings": { "fontStyle": "italic" }
+    },
+    {
+      "name": "Links",
+      "scope": ["markup.underline.link", "string.other.link"],
+      "settings": { "foreground": "#1F5AA8", "fontStyle": "underline" }
+    },
+    {
+      "name": "Invalid and errors",
+      "scope": ["invalid", "invalid.illegal", "markup.deleted"],
+      "settings": { "foreground": "#C43A3D" }
+    },
+    {
+      "name": "Diff insertions",
+      "scope": ["markup.inserted", "markup.inserted.diff"],
+      "settings": { "foreground": "#367F39" }
+    },
+    {
+      "name": "Diff changes",
+      "scope": ["markup.changed", "meta.diff.header"],
+      "settings": { "foreground": "#B25000" }
+    }
+  ]
+}

@@ -1,0 +1,84 @@
+<!doctype html>
+<html>
+<head>
+<meta charset="utf-8">
+<title>Metal Gray preview</title>
+<style>
+  :root {
+    --bg:#E8E8E8; --editor:#F5F5F5; --fg:#1E1E1E; --sidebar:#DCDCDC;
+    --border:#9C9C9C; --muted:#4A4A4A; --sel:#3570C2; --selfg:#FFF;
+    --red:#C43A3D; --yellow:#F5BE4E; --green:#367F39;
+    --kw:#1F5AA8; --str:#367F39; --num:#B25000; --type:#0B6E7B; --com:#6E6E6E;
+    --tbg:#ECECEC; --twhite:#CFCFCF; --tblack:#333;
+  }
+  .dark {
+    --bg:#2E2E2E; --editor:#262626; --fg:#E8E8E8; --sidebar:#333;
+    --border:#555; --muted:#A8A8A8; --sel:#7FB2F0; --selfg:#1E1E1E;
+    --red:#F2777A; --yellow:#F5BE4E; --green:#8FD19E;
+    --kw:#7FB2F0; --str:#8FD19E; --num:#F0A860; --type:#6FD0D8; --com:#9A9A9A;
+    --tbg:#262626; --twhite:#E8E8E8; --tblack:#333;
+  }
+  * { box-sizing:border-box; margin:0; }
+  body { font:13px -apple-system, "Helvetica Neue", sans-serif; background:#B8B8B8; padding:24px; }
+  h1 { font-size:15px; color:#1E1E1E; margin-bottom:16px; font-weight:600; }
+  .variant { border:1px solid #9C9C9C; margin-bottom:24px; }
+  .app { display:flex; min-height:340px; }
+  .side { width:180px; background:var(--sidebar); border-right:1px solid var(--border); padding:10px 0; }
+  .side div { padding:5px 14px; color:var(--fg); }
+  .side .act { background:var(--sel); color:var(--selfg); }
+  .main { flex:1; display:flex; flex-direction:column; }
+  .bar { background:var(--bg); border-bottom:1px solid var(--border); padding:6px 12px; color:var(--fg); display:flex; gap:8px; align-items:center; }
+  .tl { width:12px; height:12px; border-radius:50%; display:inline-block; }
+  .tl.r{background:var(--red)} .tl.y{background:var(--yellow)} .tl.g{background:var(--green)}
+  .ed { flex:1; background:var(--editor); color:var(--fg); padding:14px; font:12px/1.7 "SF Mono", Menlo, monospace; white-space:pre; }
+  .kw{color:var(--kw)} .str{color:var(--str)} .num{color:var(--num)} .ty{color:var(--type)} .com{color:var(--com); font-style:italic} .fn{color:var(--kw)}
+  .stat { padding:7px 14px; background:var(--bg); border-top:1px solid var(--border); color:var(--muted); display:flex; gap:18px; font-size:12px; }
+  .term { background:var(--tbg); color:var(--fg); font:12px/1.7 "SF Mono", Menlo, monospace; padding:12px 14px; border-top:1px solid var(--border); white-space:pre; }
+  .c-red{color:var(--red)} .c-grn{color:var(--green)} .c-ylw{color:#B25E09} .c-blu{color:var(--kw)} .c-cyn{color:var(--type)} .c-mag{color:#7B3FA0} .dark .c-ylw{color:#F5BE4E} .dark .c-mag{color:#C79BE8}
+  .caption { padding:6px 12px; font-size:12px; color:#333; background:#B8B8B8; }
+</style>
+</head>
+<body>
+<h1>Metal Gray — Orca theme preview (solid colors only)</h1>
+
+<div class="variant">
+  <div class="app">
+    <div class="side">
+      <div class="act">Explorer</div><div>Search</div><div>Source Control</div><div>Terminal</div><div>Settings</div>
+    </div>
+    <div class="main">
+      <div class="bar"><span class="tl r"></span><span class="tl y"></span><span class="tl g"></span>&nbsp; main.rs — Metal Gray</div>
+      <div class="ed"><span class="kw">fn</span> <span class="fn">greet</span>(name: <span class="ty">&amp;str</span>) -&gt; <span class="ty">String</span> {
+    <span class="kw">let</span> count = <span class="num">42</span>;
+    <span class="com">// brushed metal, no gradients</span>
+    <span class="fn">format!</span>(<span class="str">"hello, {} (x{})"</span>, name, count)
+}</div>
+      <div class="term">~ <span class="c-blu">cargo</span> <span class="c-grn">build</span>
+<span class="c-grn">✔ compiled</span> in <span class="c-ylw">1.8s</span> · <span class="c-red">0 warnings</span> · <span class="c-cyn">info</span> · <span class="c-mag">debug</span></div>
+      <div class="stat"><span>✓ build passed</span><span>⚠ 1 deprecation</span><span>✖ test failed</span><span>main*</span></div>
+    </div>
+  </div>
+  <div class="caption">Metal Gray (light) — panels #E8E8E8 · sidebar #DCDCDC · borders #9C9C9C · text #1E1E1E · selection #3570C2</div>
+</div>
+
+<div class="variant dark">
+  <div class="app">
+    <div class="side">
+      <div class="act">Explorer</div><div>Search</div><div>Source Control</div><div>Terminal</div><div>Settings</div>
+    </div>
+    <div class="main">
+      <div class="bar"><span class="tl r"></span><span class="tl y"></span><span class="tl g"></span>&nbsp; main.rs — Metal Gray Graphite</div>
+      <div class="ed"><span class="kw">fn</span> <span class="fn">greet</span>(name: <span class="ty">&amp;str</span>) -&gt; <span class="ty">String</span> {
+    <span class="kw">let</span> count = <span class="num">42</span>;
+    <span class="com">// graphite, still solid colors</span>
+    <span class="fn">format!</span>(<span class="str">"hello, {} (x{})"</span>, name, count)
+}</div>
+      <div class="term">~ <span class="c-blu">cargo</span> <span class="c-grn">build</span>
+<span class="c-grn">✔ compiled</span> in <span class="c-ylw">1.8s</span> · <span class="c-red">0 warnings</span> · <span class="c-cyn">info</span> · <span class="c-mag">debug</span></div>
+      <div class="stat"><span>✓ build passed</span><span>⚠ 1 deprecation</span><span>✖ test failed</span><span>main*</span></div>
+    </div>
+  </div>
+  <div class="caption">Metal Gray Graphite (dark) — background #2E2E2E · editor #262626 · borders #555555 · text #E8E8E8</div>
+</div>
+</body>
+</html>

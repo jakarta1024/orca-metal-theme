@@ -1,0 +1,26 @@
+{
+  "manifestVersion": 2,
+  "id": "metal-gray-terminal",
+  "name": "Metal Gray Terminal",
+  "version": "0.1.0",
+  "description": "Terminal palettes for Metal Gray: brushed-metal light and graphite dark, traffic-light ANSI colors.",
+  "license": "MIT",
+  "engines": {
+    "orca": ">=1.4.246"
+  },
+  "execution": "data",
+  "contributes": {
+    "terminalThemes": [
+      {
+        "id": "metal-gray-terminal",
+        "title": "Metal Gray",
+        "path": "terminal/metal-gray.json"
+      },
+      {
+        "id": "metal-gray-terminal-graphite",
+        "title": "Metal Gray Graphite",
+        "path": "terminal/metal-gray-graphite.json"
+      }
+    ]
+  }
+}
