@@ -5,6 +5,8 @@ flat, solid cool grays (no gradients, images or transparency), Aqua blue
 selection, graphite text, and the classic traffic-light red/yellow/green for
 errors, warnings and success.
 
+![Metal Gray preview](shots/preview.png)
+
 ## Variants
 
 - **Metal Gray** (`themes/metal-gray.json`) — light brushed metal, the main theme.
