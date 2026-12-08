@@ -1,0 +1,117 @@
+{
+  "$schema": "https://raw.githubusercontent.com/stablyai/orca/main/docs/schemas/plugins/orca-catalog.v2.schema.json",
+  "catalogVersion": 2,
+  "name": "Metal Gray",
+  "owner": "jakarta1024",
+  "plugins": [
+    {
+      "id": "jakarta1024.metal-gray-theme",
+      "source": {
+        "kind": "git",
+        "url": "https://github.com/jakarta1024/orca-metal-theme.git",
+        "ref": "main"
+      },
+      "description": "Mac OS X Tiger/Leopard era brushed-metal look: flat cool grays, Aqua blue selection, traffic-light statuses. Light and graphite variants.",
+      "categories": [
+        "themes"
+      ],
+      "releases": [
+        {
+          "version": "0.1.1",
+          "commit": "d1ddc5e84668ab4932db57926158f7c997c6a7bb",
+          "contentHash": "ca17e84eb246feec1ec130c400be60e4eb812609e8fb1e3f6fd16706dbc3ac4a",
+          "execution": "data",
+          "minimumOrca": "1.4.246",
+          "name": "Metal Gray",
+          "contributes": [
+            {
+              "kind": "themes",
+              "name": "Metal Gray"
+            },
+            {
+              "kind": "themes",
+              "name": "Metal Gray Graphite"
+            }
+          ],
+          "license": "MIT",
+          "repository": "https://github.com/jakarta1024/orca-metal-theme"
+        },
+        {
+          "version": "0.1.0",
+          "commit": "023a328f9e6c47b46143ff5f179857dfa2674d41",
+          "contentHash": "f0791aba8e6f5a66ec9e2192ed2f66591663ce5e4f16a4e74901ace75abddab5",
+          "execution": "data",
+          "minimumOrca": "1.4.246",
+          "name": "Metal Gray",
+          "contributes": [
+            {
+              "kind": "themes",
+              "name": "Metal Gray"
+            },
+            {
+              "kind": "themes",
+              "name": "Metal Gray Graphite"
+            }
+          ],
+          "license": "MIT",
+          "repository": "https://github.com/jakarta1024/orca-metal-theme"
+        }
+      ]
+    },
+    {
+      "id": "jakarta1024.metal-gray-terminal",
+      "source": {
+        "kind": "git",
+        "url": "https://github.com/jakarta1024/orca-metal-theme.git",
+        "ref": "main",
+        "path": "terminal"
+      },
+      "description": "Terminal palettes for Metal Gray: brushed-metal light and graphite dark, traffic-light ANSI colors.",
+      "categories": [
+        "terminal-themes"
+      ],
+      "releases": [
+        {
+          "version": "0.1.1",
+          "commit": "d1ddc5e84668ab4932db57926158f7c997c6a7bb",
+          "contentHash": "5a02dc12e311204850b5b6c8bc3a089a06de491e8db9e4d130a0b26349153dd7",
+          "execution": "data",
+          "minimumOrca": "1.4.246",
+          "name": "Metal Gray Terminal",
+          "contributes": [
+            {
+              "kind": "terminalThemes",
+              "name": "Metal Gray"
+            },
+            {
+              "kind": "terminalThemes",
+              "name": "Metal Gray Graphite"
+            }
+          ],
+          "license": "MIT",
+          "repository": "https://github.com/jakarta1024/orca-metal-theme"
+        },
+        {
+          "version": "0.1.0",
+          "commit": "023a328f9e6c47b46143ff5f179857dfa2674d41",
+          "contentHash": "71b9310a80a004dc7734b4feb1899f723c0940d4cbc52f6642092f2ed7a4eb7c",
+          "execution": "data",
+          "minimumOrca": "1.4.246",
+          "name": "Metal Gray Terminal",
+          "contributes": [
+            {
+              "kind": "terminalThemes",
+              "name": "Metal Gray"
+            },
+            {
+              "kind": "terminalThemes",
+              "name": "Metal Gray Graphite"
+            }
+          ],
+          "license": "MIT",
+          "repository": "https://github.com/jakarta1024/orca-metal-theme"
+        }
+      ]
+    }
+  ]
+}
