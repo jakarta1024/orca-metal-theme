@@ -22,7 +22,21 @@ All body-text pairs meet WCAG AA (4.5:1) against their backgrounds.
 `terminal/` is a separate terminal-theme plugin (`metal-gray-terminal`) with
 matching light and graphite ANSI palettes, including bright variants.
 
-## Try it
+## Install
+
+Both plugins are listed in Orca's community catalog. In Orca, open
+Settings → Plugins and search for **Metal Gray**, or run:
+
+```sh
+orca plugin install jakarta1024.metal-gray-theme     # app theme
+orca plugin install jakarta1024.metal-gray-terminal  # terminal palette
+```
+
+The repository's `orca-catalog.json` lists both plugins, so it can also be
+added as a catalog of its own: Settings → Plugins → Add marketplace, URL
+`https://github.com/jakarta1024/orca-metal-theme.git`, ref `main`.
+
+## Try it from a checkout
 
 ```sh
 orca plugin dev load .          # app theme

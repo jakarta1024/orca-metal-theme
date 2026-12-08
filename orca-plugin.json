@@ -2,7 +2,7 @@
   "manifestVersion": 2,
   "id": "metal-gray-theme",
   "name": "Metal Gray",
-  "version": "0.1.0",
+  "version": "0.1.1",
   "description": "Mac OS X Tiger/Leopard era brushed-metal look: flat cool grays, Aqua blue selection, traffic-light statuses. Solid colors only.",
   "license": "MIT",
   "engines": {
